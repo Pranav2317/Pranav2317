@@ -63,7 +63,7 @@ ML model predicting household water usage — 0.9772 R² with LightGBM.
 
 ## 📊 GitHub Stats
 
-![Pranabh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Pranav2317&show_icons=true&theme=tokyonight&hide_border=true)
+![Pranabh's GitHub stats](https://pranav-stats.vercel.app/api?username=Pranav2317&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
